@@ -104,7 +104,7 @@ holds the measures. The planned reconciliation page compares DAX output with `ma
 
 ## Related projects
 - [marketdata-lakehouse](https://github.com/narasimhamungi/marketdata-lakehouse) - the multi-source price warehouse this reads from.
-- [snowflake-bi-lab](https://github.com/narasimhamungi/snowflake-bi-lab) - loads the same gold layer into Snowflake with load verification and a data-quality suite.
+- [snowflake-warehouse](https://github.com/narasimhamungi/snowflake-warehouse) - loads the same gold layer into Snowflake with load verification and a data-quality suite.
 
 ## License
 MIT - see [LICENSE](LICENSE).
